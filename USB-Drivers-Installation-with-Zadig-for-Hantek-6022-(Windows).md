@@ -6,7 +6,7 @@
 1. Connect Hantek 6022 to computer.
 2. Go to **Device Manager** and find **Unknown Device** associated with Hantek 6022
 3. Right click on device and choose **Update Driver**
-4. Select **Find Driver on Computer** and select folder with Official Driver
+4. Select **Browse my computer for driver software** and select folder with Official Driver
 5. Wait for installation completing successfully.
 6. Open Zadig and select **List all Devices** from **Options** menu.
 7. Select Hantek 6022 from list and choose a driver to install.
